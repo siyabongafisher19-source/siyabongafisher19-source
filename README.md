@@ -60,6 +60,22 @@ Real-time YOLOv8 object detection for team Red Horizon Initiative's Mars rover i
 SolidWorks modelling and drawings, and hands-on electrical and mechanical integration on Sunchaser 4, TUT's solar race car.<br>
 <sub><code>SolidWorks</code> <code>Drawings</code> <code>Integration</code></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/14-microphone-amplifier"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-14-micamp.png" alt="Microphone amplifier"></a>
+<b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/14-microphone-amplifier">🎙️ Microphone amplifier</a></b><br>
+<sub>individual build · ELS105B</sub><br>
+A four-stage audio amplifier, BJT gain stages, a TL074 and a TIP31/TIP32 push-pull output, laid out in Proteus, etched, built and boxed.<br>
+<sub><code>Proteus</code> <code>PCB etching</code> <code>Analogue</code> <code>Soldering</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/15-mobile-solar-carport"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-15-carport.png" alt="Mobile Solar Carport"></a>
+<b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/15-mobile-solar-carport">🅿️ Mobile Solar Carport</a></b><br>
+<sub>design project</sub><br>
+A relocatable carport with telescopic legs and tilting solar panels: SolidWorks assembly, drawings with a parts list, and a working scale model.<br>
+<sub><code>SolidWorks</code> <code>Drawings</code> <code>Model making</code></sub>
+</td>
 <td width="50%" valign="top"></td>
 </tr>
 </table>
@@ -104,10 +120,16 @@ An Arduino Nano robot built up module by module: I2C LCD, ultrasonic and line se
 <a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/12-siemens-tia-portal"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-12-tia.png" alt="Siemens TIA Portal"></a>
 <b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/12-siemens-tia-portal">🏭 Siemens TIA Portal</a></b><br>
 <sub>industry training</sub><br>
-TIA-MICRO1 and TIA-MICRO2 on the S7-1200, and the Siemens Mechatronic Systems Certification Program, Level 1.<br>
-<sub><code>S7-1200</code> <code>TIA Portal</code> <code>PROFINET</code> <code>PID</code></sub>
+TIA-MICRO1 and TIA-MICRO2 on the S7-1200, SMSCP Level 1, and a browser-based digital twin of the Micro 1 and Micro 2 practical stations you can run live.<br>
+<sub><code>S7-1200</code> <code>TIA Portal</code> <code>Digital twin</code> <code>Three.js</code></sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/13-ros2-turtlebot3"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-13-ros2.png" alt="ROS 2 with the TurtleBot3"></a>
+<b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/13-ros2-turtlebot3">🐢 ROS 2 with the TurtleBot3</a></b><br>
+<sub>robotics course · TUT and FH Aachen</sub><br>
+Five sessions on a real TurtleBot3 Burger: nodes, topics, TF2, URDF, AprilTags and Nav2, ending in a scored LIDAR race round a walled course.<br>
+<sub><code>ROS 2</code> <code>Python</code> <code>TF2</code> <code>LIDAR</code></sub>
+</td>
 </tr>
 </table>
 
