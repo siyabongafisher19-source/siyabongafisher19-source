@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/banner.png" alt="Siyabonga Fisher: robotics, automation, PLCs, electronics and PCBs" width="100%">
+  <img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/banner-mechatronic-graduate.png" alt="Siyabonga Fisher, Mechatronic Engineering Graduate: robotics, automation, PLCs, electronics and PCBs" width="100%">
 </p>
 
 <p align="center">
