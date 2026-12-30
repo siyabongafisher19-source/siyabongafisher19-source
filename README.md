@@ -72,7 +72,7 @@ A four-stage audio amplifier, BJT gain stages, a TL074 and a TIP31/TIP32 push-pu
 <td width="50%" valign="top">
 <a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/15-mobile-solar-carport"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-15-carport.png" alt="Mobile Solar Carport"></a>
 <b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/15-mobile-solar-carport">🅿️ Mobile Solar Carport</a></b><br>
-<sub>design project</sub><br>
+<sub>design project · DOM216B · June 2025</sub><br>
 A relocatable carport with telescopic legs and tilting solar panels: SolidWorks assembly, drawings with a parts list, and a working scale model.<br>
 <sub><code>SolidWorks</code> <code>Drawings</code> <code>Model making</code></sub>
 </td>
