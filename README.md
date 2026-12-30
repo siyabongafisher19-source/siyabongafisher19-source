@@ -47,8 +47,8 @@ A third-order circuit modelled three independent ways in Simulink, all agreeing 
 <td width="50%" valign="top">
 <a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/04-cars4mars-rover-vision"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-04-rover.png" alt="Rover object detection"></a>
 <b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/04-cars4mars-rover-vision">🤖 Rover object detection</a></b><br>
-<sub>team project · 3rd overall</sub><br>
-Real-time object detection for the TUT Cars4Mars rover, used for autonomous and manual navigation.<br>
+<sub>team project · 1st Launch Stage · 3rd Mars Stage</sub><br>
+Real-time YOLOv8 object detection for team Red Horizon Initiative's Mars rover in the Cars4Mars Africa Rover Challenge.<br>
 <sub><code>YOLOv8</code> <code>OpenCV</code> <code>ROS 2</code> <code>Python</code></sub>
 </td>
 </tr>
@@ -57,7 +57,7 @@ Real-time object detection for the TUT Cars4Mars rover, used for autonomous and 
 <a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/06-tut-solar-car"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-06-solar.png" alt="TUT Solar Car Team"></a>
 <b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/06-tut-solar-car">☀️ TUT Solar Car Team</a></b><br>
 <sub>team project</sub><br>
-SolidWorks modelling and drawings, and hands-on electrical and mechanical integration on a solar vehicle.<br>
+SolidWorks modelling and drawings, and hands-on electrical and mechanical integration on Sunchaser 4, TUT's solar race car.<br>
 <sub><code>SolidWorks</code> <code>Drawings</code> <code>Integration</code></sub>
 </td>
 <td width="50%" valign="top"></td>
