@@ -45,7 +45,7 @@ A third-order circuit modelled three independent ways in Simulink, all agreeing 
 <sub><code>MATLAB</code> <code>Simulink</code> <code>Root locus</code> <code>State space</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/04-cars4mars-rover-vision"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-04-rover.png" alt="Rover object and colour detection"></a>
+<a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/04-cars4mars-rover-vision"><img src="https://raw.githubusercontent.com/siyabongafisher19-source/engineering-portfolio/main/assets/card-04-rover-render.png" alt="Rover object and colour detection"></a>
 <b><a href="https://github.com/siyabongafisher19-source/engineering-portfolio/tree/main/04-cars4mars-rover-vision">🤖 Rover object & colour detection</a></b><br>
 <sub>sensor development · team project · 1st Launch Stage · 3rd Mars Stage</sub><br>
 Real-time YOLOv8 object detection for team Red Horizon Initiative's Mars rover in the Cars4Mars Africa Rover Challenge.<br>
